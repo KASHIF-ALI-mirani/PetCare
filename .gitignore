@@ -13,3 +13,26 @@
 .externalNativeBuild
 .cxx
 local.properties
+# Gradle / build files
+/build/
+/app/build/
+/.gradle/
+/local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editors
+.idea/
+*.iml
+*.iws
+
+# Misc
+*.log
+*.class
+*.jar
+
+# Firebase / secrets
+google-services.json
+.env
